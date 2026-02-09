@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy 19th Birthday Meghna 🩵</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(180deg, #0f172a, #020617);
+      color: #f8fafc;
+    }
+
+    /* Soft music notice */
+    .music-note {
+      position: fixed;
+      bottom: 15px;
+      right: 15px;
+      font-size: 0.85rem;
+      opacity: 0.6;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 4rem;
+      color: #b7d7ff;
+      animation: glow 3s ease-in-out infinite;
+    }
+
+    .hero span {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      color: #e5e7eb;
+      max-width: 700px;
+    }
+
+    section {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .card {
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255,255,255,0.05);
+      padding: 40px;
+      border-radius: 22px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    }
+
+    .card h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.4rem;
+      color: #c7ddff;
+      margin-bottom: 20px;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      line-height: 1.9;
+      color: #f1f5f9;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: 50px auto 0;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.5);
+      transition: 0.4s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .countdown {
+      font-size: 1.4rem;
+      margin-top: 15px;
+      color: #bfdbfe;
+    }
+
+    footer {
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 1rem;
+      color: #c7ddff;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 10px rgba(183,215,255,0.4); }
+      50% { text-shadow: 0 0 25px rgba(183,215,255,0.8); }
+      100% { text-shadow: 0 0 10px rgba(183,215,255,0.4); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgm" loop>
+  <source src="bgm.mp3" type="audio/mpeg">
+  </audio>
+  
+  <button onclick="document.getElementById('bgm').play()" 
+  style="
+  position:fixed;
+  bottom:20px;
+  left:20px;
+  background:#b7d7ff;
+  border:none;
+  padding:10px 16px;
+  border-radius:20px;
+  font-size:14px;
+  cursor:pointer;">
+  🎶 play music
+  </button>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Meghna 🩵</h1>
+    <span>
+      Happy 19th Birthday.<br>
+      To my favorite person, my calm, my comfort.
+    </span>
+  </div>
+
+  <!-- MESSAGE -->
+  <section>
+    <div class="card">
+      <p>
+        I am really proud of you Meghma,  
+        today is my muse's birthday 🩵🩵  
+        hope you enjoy your day andd eat a lottt.
+      </p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section>
+    <h2 style="font-family:'Dancing Script',cursive;color:#c7ddff;">
+      Some of my favorite memories of us
+    </h2>
+
+    <div class="gallery">
+      <img src="img1.jpg">
+      <img src="img2.jpg">
+      <img src="img3.jpg">
+      <img src="img4.jpg">
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section>
+    <div class="card">
+      <h2>We meet soon</h2>
+      <p class="countdown">
+        Just <strong>15 hours</strong> and <strong>30 minutes</strong> to go ⏳
+      </p>
+      <p>
+        Until then, know this —  
+        I’m grateful for you, always.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROMISE -->
+  <section>
+    <div class="card">
+      <p style="font-family:'Dancing Script',cursive;font-size:2rem;color:#b7d7ff;">
+        I’ll make it memorable when we meet 🤍
+      </p>
+      <p>
+        Happy Birthday again, Meghna.  
+        You mean more to me than words can explain.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    Made with love, just for you 🩵
+  </footer>
+
+</body>
+</html>
